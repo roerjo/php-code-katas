@@ -2,7 +2,7 @@
     "name": "roerjo/prime-factors",
     "description": "PHP code kata for prime factors",
     "require": {
-        "phpunit/phpunit": "^8.3"
+        "phpunit/phpunit": "^12.5"
     },
     "autoload": {
         "psr-4": {
